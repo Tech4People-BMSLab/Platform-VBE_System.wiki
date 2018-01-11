@@ -1,5 +1,4 @@
-Please find screenshot from VBE app and the functionalities they support:
-(You can download and access the application : https://drive.google.com/open?id=0B1AbMNGY-32NOThIQVk4NHBYekk) 
+Please find below the functionalities of from VBE app:
 
 ### TOP LEFT (SETUP Screen)
 
